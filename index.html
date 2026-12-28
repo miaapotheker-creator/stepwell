@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#eef7f2" />
+  <title>StepWell — Plantar Recovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="extra.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR RECOVERY SPACE</p>
+        <h1>Good morning, Mia <span aria-hidden="true">🌿</span></h1>
+      </div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Open settings">⚙</button>
+    </header>
+
+    <section class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow light">TODAY'S FOCUS</p>
+        <h2>Small steps.<br><em>Stronger feet.</em></h2>
+        <p>Consistency is your best recovery tool.</p>
+      </div>
+      <div class="plant-art" aria-hidden="true"><span>⌁</span><span>⌁</span><span>⌁</span></div>
+    </section>
+
+    <section class="stat-row" aria-label="Recovery summary">
+      <div class="stat-card"><span class="stat-icon">🔥</span><strong id="streak">0</strong><small>day streak</small></div>
+      <div class="stat-card"><span class="stat-icon">📈</span><strong id="painTrend">—</strong><small>pain trend</small></div>
+      <div class="stat-card"><span class="stat-icon">✓</span><strong id="completion">0%</strong><small>today complete</small></div>
+    </section>
+
+    <section class="section-heading"><div><p class="eyebrow">CHECK IN</p><h2>How do your feet feel?</h2></div><span class="date-pill" id="todayDate"></span></section>
+    <section class="pain-card">
+      <div class="pain-top"><span>Pain level</span><strong><span id="painValue">3</span><small>/10</small></strong></div>
+      <input id="painSlider" type="range" min="0" max="10" value="3" aria-label="Pain level from zero to ten" />
+      <div class="range-labels"><span>Feeling good</span><span>Needs care</span></div>
+      <div class="pain-tags"><button data-pain="0">😊 Comfortable</button><button data-pain="3" class="selected">😐 A little sore</button><button data-pain="7">😣 Very sore</button></div>
+      <button class="primary-btn full" id="saveCheckin">Save today's check-in</button>
+    </section>
+
+    <section class="section-heading"><div><p class="eyebrow">TODAY'S PLAN</p><h2>Care routine</h2></div><span class="progress-label" id="taskProgress">0 of 5</span></section>
+    <section class="routine-card" id="routineList"></section>
+    <section class="section-heading"><div><p class="eyebrow">MOVE GENTLY</p><h2>Daily stretches</h2></div><span class="progress-label">5–10 min</span></section>
+    <section class="stretch-grid"><article class="stretch-card"><div class="stretch-illustration calf">↗</div><strong>Wall calf stretch</strong><p>Keep your back heel down and knee straight.</p><b>3 × 30 sec / side</b></article><article class="stretch-card"><div class="stretch-illustration sole">◌</div><strong>Plantar fascia stretch</strong><p>Pull toes gently toward your shin before standing.</p><b>3 × 30 sec / side</b></article><article class="stretch-card"><div class="stretch-illustration towel">⌁</div><strong>Towel stretch</strong><p>Loop a towel around your foot and lean back softly.</p><b>3 × 30 sec / side</b></article><article class="stretch-card"><div class="stretch-illustration ankle">↻</div><strong>Ankle circles</strong><p>Move slowly through a comfortable range.</p><b>10 each direction</b></article></section>
+    <section class="tools-card"><div class="section-heading"><div><p class="eyebrow">RECOVERY KIT</p><h2>Helpful things to use</h2></div></div><div class="tool-list"><span>🧊</span><div><strong>Frozen water bottle</strong><p>Roll under your foot for 5–10 minutes after activity.</p></div><span>✓</span><div><strong>Supportive shoes</strong><p>Choose cushioned, stable shoes; avoid going barefoot on hard floors.</p></div><span>◉</span><div><strong>Soft massage ball</strong><p>Gentle rolling can feel good—never push through sharp pain.</p></div></div></section>
+    <section class="run-card"><div><p class="eyebrow">RUNNING PAUSE</p><h2>How long have you been resting?</h2><p class="muted">Track your break so you can return with intention.</p></div><label class="date-input"><span>Last run</span><input id="lastRun" type="date"></label><div class="run-days"><strong id="daysSince">—</strong><span>days since your last run</span></div><div class="return-note">Before running again: daily walking should feel comfortable, morning pain should be improving, and you should be able to do 20 controlled calf raises without a pain spike.</div></section>
+    <section class="pt-card"><div class="pt-icon">PT</div><div><p class="eyebrow">PROFESSIONAL SUPPORT</p><h2>Physical therapy</h2><p>A physical therapist can assess your gait, calves, feet, shoes, and training load, then tailor strengthening and a return-to-running plan.</p><button class="outline-btn" id="ptBtn">Questions to ask a PT</button></div></section>
+    <section class="books-card"><div class="section-heading"><div><p class="eyebrow">LEARN MORE</p><h2>Books & resources</h2></div></div><div class="book"><span>📘</span><div><strong>Fixing You: Foot & Ankle</strong><p>Mobility and strengthening ideas to discuss with a professional.</p></div></div><div class="book"><span>📗</span><div><strong>Running Rewired</strong><p>Strength and movement principles for runners returning thoughtfully.</p></div></div><div class="book"><span>📙</span><div><strong>Science of Running</strong><p>Helpful training context—use return-to-running advice conservatively.</p></div></div><p class="book-note">Books can support learning, but they do not diagnose injuries. A PT or clinician is best for your personal plan.</p></section>
+
+    <section class="section-heading plan-heading"><div><p class="eyebrow">YOUR PATH</p><h2>Recovery plan</h2></div><button class="text-btn" id="planBtn">View plan</button></section>
+    <section class="phase-card"><div class="phase-number">01</div><div><strong>Calm the pain</strong><p>Build a daily baseline before adding impact.</p><div class="phase-progress"><span></span></div></div><span class="chevron">›</span></section>
+
+    <section class="safety-card"><span class="safety-icon">💚</span><div><strong>Listen to your body</strong><p>Keep activity gentle. Stop if pain is sharp, worsening, or changing your gait. A healthcare professional can personalize your plan.</p></div></section>
+
+    <nav class="bottom-nav" aria-label="Main navigation"><button class="active" data-tab="home">⌂<span>Today</span></button><button data-tab="progress">◷<span>Progress</span></button><button data-tab="learn">✦<span>Learn</span></button></nav>
+  </main>
+
+  <dialog id="planDialog"><div class="dialog-head"><div><p class="eyebrow">4-WEEK ROADMAP</p><h2>Heal with patience</h2></div><button class="close-btn" id="closePlan">×</button></div><div class="roadmap"><div class="road-item current"><b>01</b><div><strong>Calm & connect</strong><p>Daily stretches, gentle mobility, and pain tracking.</p></div><span>Now</span></div><div class="road-item"><b>02</b><div><strong>Build strength</strong><p>Progress to controlled calf and foot strengthening.</p></div></div><div class="road-item"><b>03</b><div><strong>Return to impact</strong><p>Reintroduce walking and running gradually.</p></div></div><div class="road-item"><b>04</b><div><strong>Stay resilient</strong><p>Keep a simple maintenance routine going.</p></div></div></div></dialog>
+  <dialog id="settingsDialog"><div class="dialog-head"><div><p class="eyebrow">PREFERENCES</p><h2>Recovery settings</h2></div><button class="close-btn" id="closeSettings">×</button></div><label class="setting-row"><span>Morning reminder</span><input type="time" value="08:00"></label><label class="setting-row"><span>Evening reminder</span><input type="time" value="20:00"></label><button class="primary-btn full" id="closeSettings2">Done</button></dialog>
+  <dialog id="ptDialog"><div class="dialog-head"><div><p class="eyebrow">YOUR APPOINTMENT</p><h2>Ask your PT</h2></div><button class="close-btn" id="closePt">×</button></div><ul class="pt-questions"><li>What is the likely cause of my heel pain?</li><li>Which exercises should I do, and how often?</li><li>What pain level is acceptable during exercise?</li><li>When can I start walk/run intervals?</li><li>Could my shoes, gait, or training load be contributing?</li></ul></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="account-overlay" id="accountOverlay"><div class="account-modal"><div class="account-mark">🌿</div><p class="eyebrow">STEPWELL ACCOUNT</p><h2 id="authTitle">Save your recovery everywhere</h2><p class="auth-subtitle" id="authSubtitle">Create an account so your pain logs, routines, and progress follow you from your phone to your laptop.</p><form id="authForm"><label>Email<input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="authPassword" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label><button class="primary-btn full" type="submit" id="authSubmit">Log in</button></form><button class="auth-switch" id="authSwitch">New here? Create an account</button><p class="auth-message" id="authMessage"></p><button class="guest-btn" id="continueGuest">Continue without an account</button></div></div>
+  <div class="account-chip" id="accountChip" hidden><span>☁</span><span id="accountEmail"></span><button id="logoutBtn">Log out</button></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
