@@ -1,0 +1,10 @@
+{
+  "name": "StepWell — Daily Foot Care",
+  "short_name": "StepWell",
+  "description": "A simple daily plantar fasciitis recovery tracker.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7fbf8",
+  "theme_color": "#17483d",
+  "icons": [{"src":"stepwell-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
